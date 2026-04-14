@@ -24,4 +24,4 @@
 ---
 
 ## 📫 Connect with me
-- Email: your-email@gmail.com
+- Email: shuklaaarti57@gmail.com
