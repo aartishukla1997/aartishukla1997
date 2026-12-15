@@ -80,7 +80,7 @@
 
 ## 📫 Connect with Me
 
-📧 Email: [shuklaaarti57@gmail.com](mailto:your-email@gmail.com)
+📧 Email: [shuklaaarti548@gmail.com](mailto:your-email@gmail.com)
 💼 LinkedIn: (add later)
 
 ---
